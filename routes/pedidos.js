@@ -20,6 +20,34 @@ let pedidos = [
     ],
     total: 300,
   },
+
+  {
+    id: "2",
+    name: "John Doe",
+    calle: "Secundaria 2",
+    colonia: "Benito Juádez",
+    zipCode: "28987",
+    municipio: "Guadalajara",
+    phone: "3339654521",
+    metodoPago: "Tarjeta",
+    productos: [
+      { name: "Hawaiana mediana", cantidad: 1, value: 130 },
+      { name: "Peperoni mediana", cantidad: 1, value: 110 },
+    ],
+    total: 240,
+  },
+  {
+    id: "3",
+    name: "Jose Landa",
+    calle: "Terciaria 3",
+    colonia: "Lázaro Cárdenas",
+    zipCode: "28412",
+    municipio: "Tlaquepaque",
+    phone: "3387456532",
+    metodoPago: "Tarjeta",
+    productos: [{ name: "Napolitana grande", cantidad: 1, value: 170 }],
+    total: 170,
+  },
 ];
 
 // Obtener todos los pedidos
