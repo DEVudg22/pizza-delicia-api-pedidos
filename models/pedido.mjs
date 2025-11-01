@@ -22,7 +22,9 @@ const pedidoSchema = mongoose.Schema({
   metodoPago: {
     type: String,
   },
-  productos: [{ name: String, cantidad: Number, value: Number }],
+  productos: [
+    { productName: String, size: String, quantity: Number, price: Number },
+  ],
   total: {
     type: Number,
   },
